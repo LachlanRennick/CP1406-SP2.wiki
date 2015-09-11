@@ -15,3 +15,5 @@
 8. More stylised; not 90's.
 
 9. Designate different font sizes for headers and standard text
+
+10. Break the "About Us" Section into yearly blocks; dot points are beyond welcome at this point.
